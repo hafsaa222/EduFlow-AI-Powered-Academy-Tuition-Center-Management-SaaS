@@ -1,0 +1,7 @@
+streamlit>=1.37
+pandas>=2.2
+plotly>=5.22
+bcrypt>=4.1
+python-dotenv>=1.0
+groq>=0.9
+requests>=2.31

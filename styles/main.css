@@ -1,0 +1,20 @@
+/*
+EduFlow base stylesheet.
+
+Streamlit Community Cloud doesn't load external CSS files into the page by
+default, so the actual theme is injected at runtime via st.markdown() in
+components/ui.py (apply_theme()). This file documents the same tokens for
+anyone customizing the look outside Streamlit, or porting EduFlow to a
+different frontend.
+*/
+:root {
+  --eduflow-primary: #142B4A;
+  --eduflow-secondary: #2563EB;
+  --eduflow-accent: #38BDF8;
+  --eduflow-background: #F4F7FB;
+  --eduflow-card: #FFFFFF;
+  --eduflow-text: #172B4D;
+  --eduflow-success: #16A34A;
+  --eduflow-warning: #D97706;
+  --eduflow-error: #DC2626;
+}
