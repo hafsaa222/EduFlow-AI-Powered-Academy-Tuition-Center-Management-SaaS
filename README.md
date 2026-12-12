@@ -71,6 +71,8 @@ dashboard isn't empty.
 
 ### Demo login credentials
 
+TRY IT AT : https://eduflow-ai-powered-academy-tuition-center-management.streamlit.app/
+
 All demo accounts use password `Demo@123` (Super Admin uses `SuperAdmin@123`):
 
 | Role | Email |
